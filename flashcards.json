@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "alt_environment",
+  "front": "What is a hard hurdle?",
+  "back": "A hurdle where the incentive fee applies only to return above the hurdle rate, not to the entire profit."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a soft hurdle?",
+  "back": "A hurdle that only decides whether a fee is earned; once cleared, the fee applies to the whole profit."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What does a high-water mark protect?",
+  "back": "Investors, by charging incentive fees only on gains above the fund's prior peak net asset value."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Define clawback.",
+  "back": "A provision that makes the general partner return excess carried interest if later losses leave limited partners short of their entitlement."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a catch-up in a fee waterfall?",
+  "back": "A tier after the preferred return where the general partner receives most or all of the profit until it holds its agreed share of total profit."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Management fee base in a buyout fund",
+  "back": "Usually committed capital during the investment period, then invested capital afterward."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Limited partner liability",
+  "back": "Limited to the capital committed to the fund, provided the partner stays passive."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "General partner liability",
+  "back": "Unlimited for fund obligations, so the general partner is often held through a limited liability entity."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a master-feeder structure?",
+  "back": "Several feeder funds, for example onshore and offshore, invest in one master fund that holds the portfolio."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Why use a corporate blocker for tax-exempt investors?",
+  "back": "It prevents leveraged flow-through income from creating unrelated business taxable income."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Geltner unsmoothing formula",
+  "back": "True return = (observed return minus rho times prior observed return) divided by (1 minus rho)."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Effect of smoothing on volatility and Sharpe",
+  "back": "Measured volatility is biased downward, so the Sharpe ratio is overstated."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Effect of smoothing on correlation and beta",
+  "back": "Both are understated because price moves are delayed and spread across periods."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Section 3(c)(1) fund limit",
+  "back": "No more than 100 beneficial owners, normally accredited investors."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Section 3(c)(7) fund investors",
+  "back": "Qualified purchasers only, with no numerical cap on the number of investors."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a lockup?",
+  "back": "A period after investment during which the investor cannot redeem, giving the manager stable capital."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a gate?",
+  "back": "A limit on the share of fund assets that can be redeemed on a dealing date, with the remainder carried forward."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a side pocket?",
+  "back": "A segregated account for illiquid positions so that redemptions and new subscriptions do not share in them."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Survivorship bias in hedge fund data",
+  "back": "Funds that fail drop out of the database, so the remaining sample overstates average returns."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Backfill bias",
+  "back": "A fund joins a database and adds its prior history, which tends to be favourable, inflating index returns."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Peer group benchmark",
+  "back": "Compares a manager with the returns of other managers following a similar strategy."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Operational due diligence focus",
+  "back": "Independence of administrator, auditor and custodian, valuation policy, compliance and controls."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Main lesson of the Madoff fraud",
+  "back": "Check that independent third parties hold and verify the assets, rather than relying on the manager."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a co-investment?",
+  "back": "A direct investment alongside a fund in a single deal, usually at reduced or no fees."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is a key person provision?",
+  "back": "A clause that can suspend new investments if named senior professionals leave the fund."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What does a most favoured nation clause do?",
+  "back": "Lets an investor opt into better terms given to other investors of similar or smaller size."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Why is the incentive fee like a call option?",
+  "back": "The manager shares in gains but not losses, so the payoff has option-like features that may encourage risk taking."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "What is an illiquidity premium?",
+  "back": "Extra expected return earned for accepting the inability to sell quickly at fair value."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Overcommitment risk",
+  "back": "Capital calls may exceed distributions, forcing asset sales or borrowing when markets are weak."
+ },
+ {
+  "domain": "alt_environment",
+  "front": "Typical open-end versus closed-end structure",
+  "back": "Hedge funds are generally open-end with dealing dates; private equity funds are closed-end with a fixed term."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "CAPM expected return formula",
+  "back": "E(Ri) = rf + beta x (E(Rm) - rf). Only systematic risk, measured by beta, earns a premium."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Jensen's alpha",
+  "back": "The actual return minus the CAPM-expected return for the asset's beta. A positive value means outperformance after adjusting for market risk."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Security market line (SML)",
+  "back": "A line plotting required return against beta. Assets above it are undervalued and assets below it are overvalued."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Capital market line (CML)",
+  "back": "A line plotting expected return against total risk for efficient portfolios that mix the risk-free asset and the market portfolio. Its slope is the market Sharpe ratio."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Systematic versus idiosyncratic risk",
+  "back": "Systematic risk affects the whole market and cannot be diversified away. Idiosyncratic risk is firm-specific and can be reduced by diversification."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Arbitrage pricing theory (APT)",
+  "back": "Expected return is a linear function of exposures to several risk factors. It rests on no-arbitrage rather than on a single market portfolio."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Fama-French three factors",
+  "back": "Market excess return, size (SMB, small minus big), and value (HML, high minus low book-to-market)."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Carhart's added factor",
+  "back": "Momentum, based on past winners minus past losers, added to the three Fama-French factors."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Weak-form efficiency",
+  "back": "Prices already reflect all past price and volume data, so technical analysis cannot earn abnormal returns."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Semi-strong form efficiency",
+  "back": "Prices reflect all public information, so fundamental analysis of public data cannot earn abnormal returns."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Strong-form efficiency",
+  "back": "Prices reflect all information, public and private, so even insiders cannot earn abnormal returns."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Joint hypothesis problem",
+  "back": "Any test of efficiency also tests an asset pricing model, so abnormal returns may signal a poor model instead of inefficiency."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Disposition effect",
+  "back": "The tendency to sell winners too early and hold losers too long, driven by loss aversion and regret."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Anchoring bias",
+  "back": "Giving too much weight to an initial reference point and adjusting too little as new information arrives."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Overconfidence bias",
+  "back": "Overestimating the accuracy of one's own knowledge or skill, which often leads to excessive trading and concentrated bets."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Limits to arbitrage",
+  "back": "Costs and risks, such as noise-trader risk, funding limits, and short-selling costs, that let mispricings persist."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Exact Fisher relation",
+  "back": "(1 + nominal rate) = (1 + real rate) x (1 + expected inflation)."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Effective annual rate from a periodic rate",
+  "back": "EAR = (1 + periodic rate)^m - 1, where m is the number of compounding periods per year."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "NPV decision rule",
+  "back": "Accept a project with a positive NPV at the required return. NPV measures the increase in value in currency terms."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Why can IRR mislead?",
+  "back": "It can give multiple or no solutions when cash flows change sign more than once, and it can rank mutually exclusive projects differently from NPV."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "MIRR",
+  "back": "Modified IRR, which compounds interim inflows at a stated reinvestment rate and discounts outflows at a financing rate, then solves for a single rate."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Implied forward rate from spot rates",
+  "back": "(1 + spot2)^2 = (1 + spot1) x (1 + f). Solve for f to find the one-year rate one year ahead."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Liquidity preference theory",
+  "back": "Forward rates include a premium for holding longer bonds, so the yield curve tends to slope upward."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Portfolio variance for two assets",
+  "back": "w1^2 s1^2 + w2^2 s2^2 + 2 w1 w2 rho s1 s2. Lower correlation reduces portfolio risk."
+ },
+ {
+  "domain": "financial_economics",
+  "front": "Single-index model intercept and slope",
+  "back": "In a regression of excess returns on market excess returns, the intercept is alpha and the slope is beta."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Arithmetic vs geometric mean",
+  "back": "The arithmetic mean averages periodic returns; the geometric mean is the compound annual rate and is lower when returns vary."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Volatility drag approximation",
+  "back": "Geometric mean is roughly the arithmetic mean minus half the variance."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Sample standard deviation",
+  "back": "Square root of the sum of squared deviations from the mean divided by n - 1."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Skewness",
+  "back": "A measure of asymmetry; negative skew means a longer left tail and a mean below the median."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Excess kurtosis",
+  "back": "Kurtosis minus 3. Positive values (leptokurtic) mean fatter tails than the normal distribution."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Correlation formula",
+  "back": "Covariance divided by the product of the two standard deviations; it ranges from -1 to +1."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Two-asset portfolio variance",
+  "back": "w1^2 s1^2 + w2^2 s2^2 + 2 w1 w2 rho s1 s2; lower correlation reduces portfolio risk."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "R-squared in simple regression",
+  "back": "The share of the dependent variable's variance explained by the regression, equal to the squared correlation."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "t-statistic of a coefficient",
+  "back": "Estimated coefficient divided by its standard error; about 2 or more in absolute value is significant at 5% in large samples."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Beta formula",
+  "back": "Covariance of the asset with the market divided by the market variance."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Geltner unsmoothing",
+  "back": "True return = (observed return - a x prior observed return)/(1 - a), where a is the smoothing parameter."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Effect of smoothing on risk statistics",
+  "back": "Reported volatility, beta and drawdown are understated and the Sharpe ratio overstated."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Square-root-of-time rule",
+  "back": "Annual volatility is monthly volatility times the square root of 12, if returns are independent."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Log return",
+  "back": "ln(1 + R); log returns add across periods and are always less than the simple return for positive gains."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Standard error of the mean",
+  "back": "Sample standard deviation divided by the square root of the sample size."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Type I and Type II errors",
+  "back": "Type I: rejecting a true null. Type II: failing to reject a false null."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Monte Carlo sample size rule",
+  "back": "Standard error falls with the square root of the number of simulations; four times more paths halves it."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Durbin-Watson statistic",
+  "back": "Tests first-order serial correlation in regression residuals; about 2 means none, below 2 suggests positive correlation."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Multicollinearity",
+  "back": "High correlation among explanatory variables producing unstable coefficients despite a high R-squared."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Jarque-Bera test",
+  "back": "A normality test based on sample skewness and kurtosis."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Survivorship bias",
+  "back": "Overstated average returns when failed funds are removed from a data set."
+ },
+ {
+  "domain": "quant_stats",
+  "front": "Time-weighted vs dollar-weighted return",
+  "back": "Time-weighted return ignores the timing and size of flows (manager skill); dollar-weighted return (IRR) reflects them."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Sharpe ratio",
+  "back": "Excess return over the risk-free rate divided by the standard deviation of returns."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Sortino ratio",
+  "back": "Excess return over a minimum acceptable return divided by downside deviation."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Treynor ratio",
+  "back": "Excess return over the risk-free rate divided by beta, the measure of systematic risk."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Information ratio",
+  "back": "Active return over a benchmark divided by tracking error."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "What does a positive Jensen's alpha say about a manager after adjusting for beta?",
+  "back": "Skill or other return sources beyond market exposure, when the CAPM benchmark is correct for the fund."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "M-squared (Modigliani)",
+  "back": "The return a portfolio would earn if levered or de-levered to match the benchmark's volatility."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Parametric VaR",
+  "back": "Loss estimate using a distribution assumption, usually normal: z-score times volatility times portfolio value, adjusted for the mean."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Conditional VaR (expected shortfall)",
+  "back": "The average loss in the tail beyond the VaR threshold."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Maximum drawdown",
+  "back": "The largest peak-to-trough decline in value over a period."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Downside deviation",
+  "back": "Standard deviation computed only from returns below a minimum acceptable return."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Omega ratio",
+  "back": "Probability-weighted gains above a threshold divided by probability-weighted losses below it."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Calmar ratio",
+  "back": "Annualized return divided by maximum drawdown."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Tracking error",
+  "back": "The standard deviation of the difference between portfolio and benchmark returns."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Why does the square-root-of-time rule fail for illiquid alternatives?",
+  "back": "Smoothed, autocorrelated returns understate monthly volatility, so scaling by the square root of time understates annual risk."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Volatility drag",
+  "back": "The gap between arithmetic and geometric returns, about half the variance."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Effect of return smoothing",
+  "back": "Understates volatility and correlation, which inflates the Sharpe ratio."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Unsmoothing returns",
+  "back": "Remove the autocorrelation from observed returns to estimate true risk, for example (R minus alpha times prior R) divided by (1 minus alpha)."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "How is excess kurtosis different from skewness?",
+  "back": "Excess kurtosis measures tail thickness on both sides, while skewness measures whether one tail is longer than the other."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Appraisal ratio",
+  "back": "Alpha divided by residual (non-systematic) risk."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Stress testing",
+  "back": "Estimating losses under specified extreme scenarios not necessarily seen in the historical sample."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Recovery from a loss",
+  "back": "A loss of x percent needs a gain of x divided by (1 minus x) to recover, such as 33.3% after a 25% loss."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Risk budgeting",
+  "back": "Allocating the portfolio's total risk among strategies by their contribution to risk, rather than by capital weight."
+ },
+ {
+  "domain": "risk_performance",
+  "front": "Up/down capture ratio",
+  "back": "Up-market capture divided by down-market capture, with values above 1.0 showing favorable asymmetry."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Forward price with no income",
+  "back": "F = S times e^(rT), or S(1 + r)^T with discrete compounding."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Cost of carry model with storage and convenience yield",
+  "back": "F = S times e^((r + u - y)T), where u is the storage cost and y the convenience yield."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Put-call parity (European, no dividends)",
+  "back": "C - P = S - K/(1 + r)^T, or S - K e^(-rT)."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Risk-neutral probability, one-period binomial",
+  "back": "q = (1 + r - d)/(u - d)."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Does risk-neutral pricing assume investors are risk neutral?",
+  "back": "No, it is a pricing device derived from replication and no-arbitrage."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Effect of higher volatility on options",
+  "back": "Raises the value of both calls and puts."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Effect of higher interest rates on options",
+  "back": "Raises call values and lowers put values."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Put delta from call delta",
+  "back": "Put delta = call delta minus 1."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "When is gamma highest?",
+  "back": "For at-the-money options, especially near expiry."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "What does vega measure?",
+  "back": "Sensitivity of option value to a change in volatility."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "What does theta measure?",
+  "back": "The time decay of an option's value as expiry approaches."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Contango",
+  "back": "Futures prices above spot and rising with maturity, typical when carrying costs exceed convenience yield."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Backwardation",
+  "back": "Futures prices below spot or falling with maturity, often when convenience yield is high."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Main difference between futures and forwards",
+  "back": "Futures are standardized, exchange traded and marked to market daily; forwards are customized and settle at maturity."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Covered interest parity",
+  "back": "F = S times (1 + domestic rate)/(1 + foreign rate) for a quote of domestic per foreign currency."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Value of a long forward during its life",
+  "back": "Present value of the difference between the current forward price and the original price."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Minimum variance hedge ratio",
+  "back": "h = correlation times (spot volatility divided by futures volatility)."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "What is a swap, in forward terms?",
+  "back": "A portfolio of forward contracts on the floating rate, with the fixed rate set so the initial value is zero."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Normal backwardation",
+  "back": "Keynes's theory that futures trade below expected spot because speculators earn a premium from hedgers."
+ },
+ {
+  "domain": "derivatives_valuation",
+  "front": "Implied volatility",
+  "back": "The volatility that makes a pricing model equal the observed option price."
+ },
+ {
+  "domain": "commodities",
+  "front": "Components of commodity index return",
+  "back": "Collateral yield plus spot return plus roll yield."
+ },
+ {
+  "domain": "commodities",
+  "front": "Roll yield",
+  "back": "Return from rolling futures positions. It is positive in backwardation and negative in contango for a long investor."
+ },
+ {
+  "domain": "commodities",
+  "front": "What is the cost-of-carry link between spot and futures?",
+  "back": "Futures price equals spot plus storage, financing and insurance costs, less any convenience yield."
+ },
+ {
+  "domain": "commodities",
+  "front": "What is the convenience yield?",
+  "back": "The benefit of holding the physical commodity instead of a futures contract, which pushes the futures price below full carry."
+ },
+ {
+  "domain": "commodities",
+  "front": "Cost-of-carry model",
+  "back": "Futures price equals spot times (1 + financing + storage - convenience yield), in a simple one-period form."
+ },
+ {
+  "domain": "commodities",
+  "front": "Convenience yield",
+  "back": "The benefit of holding the physical commodity, such as keeping production running, which is higher when inventories are low."
+ },
+ {
+  "domain": "commodities",
+  "front": "Theory of storage",
+  "back": "Futures prices reflect storage costs, financing and a convenience yield that rises as inventories fall."
+ },
+ {
+  "domain": "commodities",
+  "front": "What is the Keynesian hedging pressure explanation of the futures risk premium?",
+  "back": "Producers sell futures to hedge, and speculators earn a premium for taking the long side."
+ },
+ {
+  "domain": "commodities",
+  "front": "S&P GSCI weighting",
+  "back": "World production weights, which produce a large share in energy."
+ },
+ {
+  "domain": "commodities",
+  "front": "Bloomberg Commodity Index design",
+  "back": "Weights based on liquidity and production, with caps on single commodities and sectors."
+ },
+ {
+  "domain": "commodities",
+  "front": "Excess return index",
+  "back": "Measures only futures price changes and rolls, without the collateral yield."
+ },
+ {
+  "domain": "commodities",
+  "front": "Crack spread",
+  "back": "The refining margin between crude oil and refined products such as gasoline and heating oil. The 3-2-1 spread uses 3 crude, 2 gasoline and 1 heating oil."
+ },
+ {
+  "domain": "commodities",
+  "front": "Crush spread",
+  "back": "The processing margin between soybeans and the meal and oil made from them."
+ },
+ {
+  "domain": "commodities",
+  "front": "Initial and maintenance margin",
+  "back": "Initial margin is the deposit to open a futures position. If the balance falls below maintenance margin, the trader must restore it to the initial level."
+ },
+ {
+  "domain": "commodities",
+  "front": "Futures convergence",
+  "back": "The futures price moves toward the spot price as expiry approaches."
+ },
+ {
+  "domain": "commodities",
+  "front": "Cash-and-carry arbitrage",
+  "back": "Buy the commodity, store it and sell a futures contract when the futures price exceeds the cost of carry."
+ },
+ {
+  "domain": "commodities",
+  "front": "Why commodities hedge unexpected inflation",
+  "back": "Their prices feed into price indexes and respond quickly to input cost shocks."
+ },
+ {
+  "domain": "commodities",
+  "front": "Gold term structure",
+  "back": "Usually in contango, because large above-ground stocks mean a small convenience yield."
+ },
+ {
+  "domain": "commodities",
+  "front": "Producer and consumer hedges",
+  "back": "Producers sell futures to lock in prices, and consumers such as airlines buy futures to lock in costs."
+ },
+ {
+  "domain": "commodities",
+  "front": "Stock-to-use ratio",
+  "back": "Inventory divided by annual consumption. A low ratio means little buffer and higher price volatility."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Return components of timberland",
+  "back": "Biological growth, timber price change, and harvest and management decisions."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Why can a timber owner defer harvest?",
+  "back": "Trees keep growing, so standing timber works as inventory, giving the owner a real option."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "NCREIF Timberland Index",
+  "back": "Appraisal-based index of institutional timberland returns, made up of income and appreciation."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "What is a TIMO?",
+  "back": "A timberland investment management organization that manages timberland for investors for fees."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Stumpage price",
+  "back": "The price paid to the landowner for standing timber."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Faustmann model",
+  "back": "Values bare forest land as the present value of net income from infinitely repeated harvest cycles."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Farmland cap rate",
+  "back": "Net rent divided by land value."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Growing perpetuity value of farmland",
+  "back": "Value = next year's rent divided by (required return minus growth rate)."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Farmland total return",
+  "back": "Income return from rent plus appreciation in land value."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Cash rent versus owner-operated farmland",
+  "back": "Cash rent shifts crop price and yield risk to the tenant and gives a more bond-like income."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Permanent crops",
+  "back": "Orchards and vineyards, with a long establishment period and a multi-year lag before income."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Prior appropriation water rights",
+  "back": "Seniority-based rights where the earliest beneficial user has priority in shortage."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Riparian water rights",
+  "back": "Water rights tied to ownership of land that adjoins the water source."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Ethanol gross margin per bushel",
+  "back": "Ethanol price times gallons per bushel, minus the corn price per bushel."
+ },
+ {
+  "domain": "natural_resources_land",
+  "front": "Why are NCREIF land indices smoothed?",
+  "back": "They rely on appraisals, which update slowly and understate volatility and correlation."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Economic infrastructure",
+  "back": "Assets such as toll roads, airports, ports, pipelines, and utilities that support commerce and often earn usage-based revenue."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Social infrastructure",
+  "back": "Assets such as schools, hospitals, and prisons, usually paid for through government availability payments."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Greenfield infrastructure",
+  "back": "A new project to be built, with construction, permitting, and demand ramp-up risk, and a higher expected return."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Brownfield infrastructure",
+  "back": "An existing operating asset with a cash flow history, lower risk, and a larger current yield."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Public-private partnership",
+  "back": "A long-term contract in which a private partner builds, finances, or operates a public asset and is paid under agreed terms."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "DBFO contract",
+  "back": "Design, build, finance, and operate: the private partner takes life-cycle responsibility for the asset."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Concession",
+  "back": "A time-limited contractual right to build or operate an asset, which returns to the grantor at the end of the term."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Availability payment",
+  "back": "A payment made for the asset being available to an agreed standard, not for how much it is used. It shifts demand risk to the government."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Demand risk",
+  "back": "Uncertainty about usage, such as traffic or passenger volume, which drives revenue on user-pay assets."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Regulatory asset base (RAB)",
+  "back": "The value of capital invested in a regulated asset on which the regulator allows a return."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Building-block revenue",
+  "back": "Allowed revenue equals return on the RAB, plus depreciation, plus operating costs."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Price cap (RPI-X)",
+  "back": "Allowed price growth equals inflation minus an efficiency factor X, rewarding cost savings."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Rate-of-return regulation",
+  "back": "Tariffs are set to cover costs and a fair return on invested capital."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Take-or-pay contract",
+  "back": "The customer pays for a minimum quantity or capacity whether or not it is used, securing revenue for the asset owner."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "DSCR",
+  "back": "Debt service coverage ratio: cash flow available for debt service divided by scheduled debt service. A value near 1.0 signals little cushion."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Special purpose vehicle",
+  "back": "A separate entity that holds a project's assets, contracts, and debt so lenders rely on project cash flows."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Mini-perm loan",
+  "back": "A loan that matures sooner than its amortization profile, so the borrower faces refinancing risk."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Valuing a finite concession",
+  "back": "Discount the cash flows over the concession term with no terminal value, since the asset reverts to the grantor."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Appraisal smoothing in private infrastructure",
+  "back": "Infrequent appraisals lag market changes and understate volatility and correlation with equities."
+ },
+ {
+  "domain": "infrastructure",
+  "front": "Core versus opportunistic infrastructure",
+  "back": "Core assets have stable regulated or contracted cash flows. Opportunistic investments take on development, demand, and leverage risk for higher returns."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Cap rate formula",
+  "back": "Cap rate equals net operating income divided by property value or price. It is the going-in yield before financing."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Net operating income (NOI)",
+  "back": "Effective gross income less operating expenses, before debt service, depreciation, income taxes and capital expenditures."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Effective gross income",
+  "back": "Potential gross income minus vacancy and collection loss, plus other income."
+ },
+ {
+  "domain": "real_estate",
+  "front": "What is the debt yield?",
+  "back": "Net operating income divided by the loan amount, a lender measure that ignores the interest rate and amortization."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Loan-to-value (LTV)",
+  "back": "Loan amount divided by the property's appraised value or price. A higher LTV means more leverage and more default risk."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Debt yield",
+  "back": "NOI divided by the loan amount. It ignores the interest rate and amortization, so lenders use it as a cross-check on loan size."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Negative leverage",
+  "back": "Borrowing at a rate above the property's yield, which lowers the equity return compared with an all-equity purchase."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Appraisal smoothing",
+  "back": "Appraisals adjust slowly to market changes, which lowers measured volatility and correlation and overstates risk-adjusted returns."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Unsmoothing a return series",
+  "back": "Adjusting appraisal returns for autocorrelation, for example r* = (r - (1 - a) x previous r) divided by a, which raises measured volatility."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Hedonic index",
+  "back": "A price index built by regressing prices on property characteristics such as size, age and location, so each attribute is valued separately."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Repeat-sales index",
+  "back": "A price index built from properties that sold more than once, which controls for quality but uses only repeat sellers."
+ },
+ {
+  "domain": "real_estate",
+  "front": "NCREIF Property Index (NPI)",
+  "back": "An appraisal-based, unlevered index of income-producing properties owned by institutional investors."
+ },
+ {
+  "domain": "real_estate",
+  "front": "NFI-ODCE",
+  "back": "An index of open-end diversified core equity funds. Its returns reflect fund-level leverage and fees."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Funds from operations (FFO)",
+  "back": "REIT net income plus real estate depreciation, minus gains on property sales. It is a common REIT cash earnings measure."
+ },
+ {
+  "domain": "real_estate",
+  "front": "AFFO",
+  "back": "Adjusted FFO: FFO less recurring capital expenditures and non-cash items such as straight-line rent."
+ },
+ {
+  "domain": "real_estate",
+  "front": "REIT 90% rule",
+  "back": "A US REIT must distribute at least 90% of its taxable income to shareholders to keep its tax status."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Net asset value of a REIT",
+  "back": "Market value of the properties and other assets, less debt and other liabilities, divided by shares outstanding."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Triple-net lease",
+  "back": "The tenant pays property taxes, insurance and maintenance in addition to rent, which makes the landlord's income stable."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Terminal cap rate",
+  "back": "The cap rate used to estimate the sale price at the end of a DCF holding period, usually set above the going-in rate."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Cap rate and growth",
+  "back": "Cap rate is approximately the required return minus expected perpetual income growth."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Income approach",
+  "back": "Values property from its expected income, using direct capitalization or a DCF. It is the main method for stabilized income property."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Highest and best use",
+  "back": "The use that is legally permissible, physically possible, financially feasible and maximally productive."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Balloon mortgage",
+  "back": "A loan that amortizes over a longer schedule than its term, leaving a large balance due at maturity and so creating refinancing risk."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Defeasance",
+  "back": "A prepayment method in which the borrower pledges Treasury securities that cover the scheduled payments, which releases the property."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Core, value-add and opportunistic",
+  "back": "Core buys stabilized assets at low leverage, value-add repositions properties, and opportunistic takes development and heavy lease-up risk."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Mezzanine debt in real estate",
+  "back": "Subordinate financing secured by ownership interests in the property owner, paying more than a first mortgage."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Development yield on cost",
+  "back": "Stabilized NOI divided by total project cost. Developers aim for a spread over the market cap rate to pay for development risk."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Break-even occupancy",
+  "back": "(Operating expenses + debt service) divided by potential gross income. It shows how far occupancy can fall before cash flow turns negative."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Weighted average lease term (WALT)",
+  "back": "The average remaining lease term, weighted by rent. A longer WALT indicates more stable income."
+ },
+ {
+  "domain": "real_estate",
+  "front": "Equity multiple",
+  "back": "Total cash returned to equity, including sale proceeds, divided by the equity invested. It ignores timing."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Net exposure",
+  "back": "Long positions minus short positions, as a percentage of capital. It measures the fund's directional market exposure."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Gross exposure",
+  "back": "Long positions plus short positions, as a percentage of capital. It measures total size and leverage."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "What are the long and short weights in a 130/30 fund?",
+  "back": "130% of capital long and 30% short, so net exposure is 100% and gross exposure is 160%."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Equity market-neutral strategy",
+  "back": "Holds long and short positions balanced to cut market beta, so returns come from stock selection and the short rebate."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Dollar neutral versus beta neutral",
+  "back": "Dollar neutral means equal money long and short. Beta neutral means beta-adjusted longs equal beta-adjusted shorts. A book can be one without the other."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Short-biased fund",
+  "back": "A fund with a net short portfolio and negative market beta that tends to gain when stocks fall."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Short rebate",
+  "back": "Interest earned on cash collateral from a short sale, less the lender's fee. It becomes negative for hard-to-borrow stocks."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Days to cover",
+  "back": "Short interest divided by average daily trading volume. A high figure signals greater short squeeze risk."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Short squeeze",
+  "back": "A rising price forces short sellers to buy back shares, and the buying pushes the price higher still."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Loss limit of a short position",
+  "back": "Unlimited in theory, because a stock price has no upper bound, while the maximum gain is the original price."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Merger arbitrage",
+  "back": "Buying the target of an announced deal, and often hedging the acquirer, to earn the spread if the deal closes."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Merger arbitrage spread",
+  "back": "The offer value minus the target's price, usually shown as a percentage of the target's price."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Merger arbitrage payoff shape",
+  "back": "Small, frequent gains when deals close and rare large losses when they break, like a short put option."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Implied deal probability",
+  "back": "Solve price = p x offer + (1 - p) x break price for p. It shows the completion chance the market is pricing."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Fixed exchange ratio deal",
+  "back": "The target receives a set number of acquirer shares, so its value follows the acquirer's price. Arbitrageurs hedge by shorting the acquirer."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Collar in a stock deal",
+  "back": "A band that limits changes in deal value, with a fixed ratio inside the band and an adjusted ratio outside it."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Material adverse change clause",
+  "back": "A merger clause allowing the buyer to walk away after a severe and lasting deterioration in the target's business."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Reverse termination fee",
+  "back": "A fee paid by the buyer to the target when the buyer fails to close for reasons such as financing or antitrust."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Bumpitrage",
+  "back": "Gains from a rival bid or an improved offer that raises the target's price above the original deal terms."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Hard catalyst",
+  "back": "A scheduled and identifiable corporate event, such as a vote or closing date, that forces a revaluation."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Special situations",
+  "back": "Event-driven opportunities from corporate actions such as spin-offs, buybacks, recapitalizations, or restructurings."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Spin-off mispricing",
+  "back": "Index funds and institutions often sell small spun-off shares for non-valuation reasons, creating temporary discounts."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Stub trade",
+  "back": "Parent price minus the market value of its listed subsidiary stake per parent share. It isolates the value of the rest of the parent."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Activist hedge fund",
+  "back": "Takes a significant stake and pushes for changes such as board seats, buybacks, asset sales, or strategic reviews."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Schedule 13D",
+  "back": "A US filing for holders above 5% of a voting class who may seek to influence control. Passive holders may use the shorter 13G."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Proxy contest",
+  "back": "A dissident shareholder seeks votes for its own director nominees or proposals at a shareholder meeting."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Poison pill",
+  "back": "A rights plan that lets other holders buy shares cheaply after a trigger stake is crossed, diluting a hostile bidder."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Greenmail",
+  "back": "A targeted repurchase of a raider's shares at a premium so that the raider drops its takeover attempt."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Fulcrum security",
+  "back": "The most senior class of claims not paid in full, which usually receives most of the equity of the reorganized firm."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Absolute priority rule",
+  "back": "Claims are paid in order of seniority: secured, unsecured, preferred equity, then common equity."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Debtor-in-possession financing",
+  "back": "New loans to a company in Chapter 11 that rank ahead of existing claims and fund operations during reorganization."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Loan-to-own investing",
+  "back": "Buying senior debt of a distressed company with the aim of converting it to equity and controlling the reorganized firm."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Distressed investing return",
+  "back": "Gain from buying at a deep discount and receiving a higher recovery. Return is (recovery - price) / price, plus any interest."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Why forced selling creates distressed opportunities",
+  "back": "Rules and mandates force some holders to sell downgraded securities, pushing prices below fundamental value."
+ },
+ {
+  "domain": "hf_equity_event",
+  "front": "Statistical arbitrage",
+  "back": "Many small trades on short-lived relative mispricings between related stocks, relying on mean reversion and diversification."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Margin-to-equity ratio",
+  "back": "Margin posted on futures positions divided by account equity; it is not the same as notional leverage."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Trend following",
+  "back": "Systematic strategy that goes long rising markets and short falling markets, using rules such as moving-average crossovers or breakouts."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Whipsaw",
+  "back": "Repeated false trend signals in a range-bound market, causing small losses on both sides."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Crisis alpha",
+  "back": "Positive returns from managed futures during extended equity drawdowns, because trends can be shorted."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Lookback straddle",
+  "back": "An option payoff that pays the maximum price range over the period; trend-following returns resemble a portfolio of them."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Time-series momentum",
+  "back": "Taking a long or short position in each asset based on the sign of its own past return."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Cross-sectional momentum",
+  "back": "Buying assets that have outperformed their peers and selling those that have underperformed."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Currency carry trade",
+  "back": "Borrowing in a low-yield currency and investing in a high-yield one; earns the rate gap but has negative skew."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "What does a covered interest parity violation signal?",
+  "back": "A possible arbitrage between spot, forward and interest rates, usually limited by transaction costs and funding constraints."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Discretionary vs systematic macro",
+  "back": "Discretionary managers use judgment on economic and policy views; systematic managers follow rules-based models."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Global macro",
+  "back": "Top-down strategy taking directional or relative positions across rates, currencies, commodities and equity indexes."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Volatility targeting",
+  "back": "Scaling position size inversely to expected volatility so that portfolio risk stays near a set level."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "CTA regulation (US)",
+  "back": "Commodity trading advisors are regulated by the CFTC, with the NFA as self-regulatory body."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Variation margin",
+  "back": "Daily cash paid or received to settle futures gains and losses; a margin call restores the account to initial margin."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Collateral return in managed futures",
+  "back": "Interest earned on cash and Treasury bills held as margin and backing, added to futures trading P&L."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Event risk in macro",
+  "back": "The chance that a surprise policy decision or intervention moves multiple concentrated positions against the fund."
+ },
+ {
+  "domain": "hf_macro_mf",
+  "front": "Lookback period trade-off",
+  "back": "Shorter windows react faster but produce more whipsaws and costs; longer windows trade less but miss turning points."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Convertible arbitrage",
+  "back": "Long a convertible bond and short the underlying stock in a delta ratio, earning carry and gamma profits."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Conversion premium",
+  "back": "The amount by which the convertible's price exceeds its conversion value, as a percentage of conversion value."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Bond floor",
+  "back": "The value of a convertible as a straight bond, found by discounting its cash flows at the market yield."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Busted convertible",
+  "back": "A convertible with stock far below the conversion price, so it trades like a straight bond with delta near zero."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Delta hedge ratio for a convertible",
+  "back": "Shares underlying the convertible times its delta, sold short to remove stock price risk."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Short stock rebate",
+  "back": "Interest earned on short sale proceeds less the borrow fee."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Volatility arbitrage",
+  "back": "Trading the gap between implied and realized volatility, usually with delta-hedged options."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Variance swap payoff",
+  "back": "Variance notional times the difference between realized variance and the strike variance, where variance notional is vega notional over twice the strike."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Dispersion trade",
+  "back": "Short index volatility and long constituent volatility, a bet that realized correlation is lower than implied."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "On-the-run versus off-the-run trade",
+  "back": "Long the cheaper off-the-run Treasury and short the more liquid on-the-run issue, expecting the spread to narrow."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Gross basis in Treasury futures",
+  "back": "Cash bond price minus the futures price times the conversion factor."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Net basis",
+  "back": "Gross basis minus carry, reflecting the value of the delivery options."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "DV01 hedge ratio",
+  "back": "Position DV01 divided by hedge instrument DV01 gives the number of contracts needed."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Haircut and leverage",
+  "back": "A haircut of h means the maximum leverage is 1 divided by h, such as 50 times for a 2% haircut."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Pairs trading",
+  "back": "Short the rich stock and buy the cheap stock when their spread deviates from its mean, expecting reversion."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Capital structure arbitrage",
+  "back": "Trades a mispricing between a company's securities, such as short equity and long bonds."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Negative basis trade",
+  "back": "Buy the bond and buy CDS protection when the CDS spread is below the bond spread, locking in the difference."
+ },
+ {
+  "domain": "hf_relative_value",
+  "front": "Relative value return profile",
+  "back": "Steady small gains with rare large losses, so negative skewness and fat tails, with dependence on liquidity and leverage."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a hedge fund lockup?",
+  "back": "A period after investment, often one year, during which investors cannot redeem. A soft lockup allows early exit for a fee."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What does a high-water mark do?",
+  "back": "It stops the manager from charging an incentive fee again until the fund value exceeds its previous peak net of fees."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Hard hurdle versus soft hurdle",
+  "back": "With a hard hurdle the incentive fee applies only to returns above the hurdle. With a soft hurdle, once the hurdle is cleared, the fee applies to the whole return."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a catch-up provision?",
+  "back": "After investors earn the preferred return, the manager receives most or all of the next profits until it holds its agreed share of total profit."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a lock-up period?",
+  "back": "A time after investing during which an investor cannot redeem, which lets the manager hold illiquid positions without forced selling."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a redemption notice period?",
+  "back": "The advance warning an investor must give before withdrawing, often 30 to 90 days, so the manager can raise cash in an orderly way."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Main services of a prime broker",
+  "back": "Financing and margin, securities lending for short sales, custody, trade clearing and reporting."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Role of the fund administrator",
+  "back": "Independently calculates net asset value, keeps the investor register and processes subscriptions and redemptions."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is survivorship bias in hedge fund data?",
+  "back": "Index returns look better because failed funds drop out of the database and only survivors remain in the average."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is backfill bias?",
+  "back": "Bias created when a fund joins a database and its earlier, usually strong, history is added to index returns."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is self-selection bias in hedge fund databases?",
+  "back": "Managers choose whether to report, and those with weak results may stay out, so the sample is not random."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Investable versus non-investable hedge fund index",
+  "back": "An investable index holds funds open to new capital with regular pricing and liquidity. A non-investable index covers a broader universe but cannot be bought directly."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is fee layering in a fund of funds?",
+  "back": "Investors pay management and incentive fees at both the fund of funds level and the underlying fund level."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is netting risk in a fund of funds?",
+  "back": "Underlying managers charge incentive fees on their winners while losers do not refund fees, so investor net gains are lower than the blended gross return."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Multi-manager platform versus fund of funds",
+  "back": "A multi-manager firm employs the traders and allocates internally under one entity, avoiding a second fee layer. A fund of funds invests in separate external funds."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a liquid alternative fund?",
+  "back": "A regulated fund, such as a UCITS or mutual fund, that follows hedge-fund-like strategies and offers daily liquidity with limits on leverage and illiquid assets."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Name three approaches to hedge fund replication",
+  "back": "Factor-based, rule-based and distribution replication."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a feeder fund's tax advantage in a master-feeder setup?",
+  "back": "Each feeder, such as an offshore vehicle for tax-exempt investors, can match its investors' tax status while the master trades once."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is equalization?",
+  "back": "An accounting method that makes sure investors entering at different times pay incentive fees only on gains earned since their own entry."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Why does infrequent pricing matter for hedge fund returns?",
+  "back": "It smooths returns, lowering measured volatility and raising autocorrelation, so Sharpe ratios look better than the true risk."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is style drift?",
+  "back": "A manager moves away from the stated strategy, changing the fund's risk profile without the investor choosing it."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a soft close versus a hard close?",
+  "back": "A soft close accepts only more capital from existing investors, while a hard close admits no new capital."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is a key person clause?",
+  "back": "A term that lets investors suspend contributions or redeem if named investment professionals leave the manager."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "Section 3(c)(1) versus 3(c)(7) US private funds",
+  "back": "3(c)(1) funds are limited to 100 beneficial owners, while 3(c)(7) funds accept qualified purchasers without that 100-owner cap."
+ },
+ {
+  "domain": "hf_industry_fof",
+  "front": "What is operational due diligence?",
+  "back": "Review of the manager's controls, service providers, valuation process, compliance and legal documents, separate from judging the strategy."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "DPI",
+  "back": "Distributions to paid-in capital: cumulative cash distributed divided by capital paid in. It is a realized measure."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "RVPI",
+  "back": "Residual value to paid-in capital: remaining NAV of the fund divided by paid-in capital. It reflects unrealized value."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "TVPI",
+  "back": "Total value to paid-in capital, equal to DPI plus RVPI. It combines realized and unrealized value."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "MOIC",
+  "back": "Multiple on invested capital: total value returned divided by capital invested. It ignores the timing of cash flows."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "J-curve",
+  "back": "The pattern of negative early fund returns, driven by fees and costs while holdings are carried near cost, followed by gains as value is realized."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "European waterfall",
+  "back": "Whole-fund distribution method: LPs receive contributed capital plus the preferred return on all deals before the GP receives carry."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "American waterfall",
+  "back": "Deal-by-deal distribution method that pays carry on early profitable deals, so it normally needs a clawback."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "GP clawback",
+  "back": "A provision requiring the GP to return carry received in excess of its entitlement over the life of the fund."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Hurdle rate vs catch-up",
+  "back": "The hurdle (often 8%) is the preferred return LPs earn first; a catch-up then lets the GP receive distributions until it holds its carry share of total profit."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Capital call (drawdown)",
+  "back": "A notice requiring LPs to fund part of their commitment, used to pay for investments, fees and expenses."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Unfunded commitment",
+  "back": "The portion of an LP's commitment not yet called; it is a future liability the LP must be ready to fund."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Leveraged buyout (LBO)",
+  "back": "Acquisition of a company financed largely with debt secured on the target's cash flows and assets, with a smaller equity cheque from the sponsor."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Three sources of buyout value",
+  "back": "EBITDA growth (operational improvement), multiple expansion, and debt paydown or financial engineering."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Secondary buyout",
+  "back": "A sale of a portfolio company from one private equity sponsor to another."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "GP-led secondary (continuation fund)",
+  "back": "A transaction in which a GP moves one or more assets into a new vehicle, giving existing LPs the choice to sell or roll over."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "LP-led secondary",
+  "back": "A sale by an LP of its fund interest to a buyer, usually priced as a percentage of reported NAV."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Kaplan-Schoar PME",
+  "back": "Ratio of index-scaled distributions to index-scaled contributions. Above 1 means the fund beat the public index."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Direct Alpha",
+  "back": "A PME variant that compounds cash flows at index returns and reports an annualized excess return over the index."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Subscription credit line",
+  "back": "Fund-level borrowing secured on LP commitments that delays capital calls, raising reported IRR and leaving MOIC flat or lower."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Dividend recapitalization",
+  "back": "Raising new debt at a portfolio company to pay a dividend to its owner, returning cash earlier and raising risk."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Covenant-lite loan",
+  "back": "A loan without periodic maintenance financial covenants, giving borrowers flexibility and lenders less early warning."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Management buyout vs management buy-in",
+  "back": "In an MBO the existing managers acquire the company; in an MBI an outside management team takes over."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Key person clause",
+  "back": "Fund term that can suspend new investments if named senior partners cease to be actively involved."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Co-investment",
+  "back": "Direct investment alongside a fund in a particular deal, usually with reduced or no management fee and carry."
+ },
+ {
+  "domain": "private_equity_buyouts",
+  "front": "Distribution in kind",
+  "back": "Transfer of securities, rather than cash, from the fund to its LPs."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Pre-money valuation",
+  "back": "The value of a company before a new investment. Pre-money plus the new investment equals post-money value."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Post-money valuation",
+  "back": "Pre-money value plus the new cash invested. Investor ownership equals investment divided by post-money value."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Option pool shuffle",
+  "back": "Creating or enlarging the employee option pool before the round, which lowers the effective pre-money value for existing holders."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "1x non-participating preferred",
+  "back": "The holder takes the greater of its invested amount or its as-converted share of proceeds, but not both."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Participating preferred",
+  "back": "The holder takes its liquidation preference first and then also shares in the remaining proceeds with common holders."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Participation cap",
+  "back": "A limit on total proceeds under participating preferred, often a multiple of the investment, such as 2x. Above the cap the holder may convert instead."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Full ratchet anti-dilution",
+  "back": "After a down round, the conversion price drops to the new lower price, giving the holder the most protection and founders the most dilution."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Broad-based weighted average anti-dilution",
+  "back": "Adjusts the conversion price using the new price and the number of shares issued relative to all fully diluted shares, so protection is milder than full ratchet."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Convertible note",
+  "back": "Debt that converts into equity at a later priced round, usually with a discount and often a valuation cap."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Valuation cap",
+  "back": "The maximum valuation at which a note or SAFE converts, so early investors get a lower price if the round is priced higher."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Post-money SAFE",
+  "back": "A simple agreement for future equity where ownership is fixed at purchase amount over the post-money cap, measured before the new round money."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Venture capital method",
+  "back": "Values a company by dividing the expected exit value by the target return multiple or discounting it at the required return."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "First Chicago method",
+  "back": "Values a company as a probability-weighted average of success, sideways and failure scenarios."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Pro rata right",
+  "back": "The right to invest in a later round in proportion to current ownership, to avoid dilution."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Drag-along right",
+  "back": "Lets majority holders require minority holders to join a sale on the same terms."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Tag-along right",
+  "back": "Lets minority holders join a sale by a major holder on the same terms, so they are not left behind."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Down round",
+  "back": "A financing at a lower valuation than the prior round. It often triggers anti-dilution adjustments."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Pay-to-play",
+  "back": "A provision that reduces the rights of existing preferred holders who do not invest in a new round."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Lock-up agreement",
+  "back": "A restriction that bars insiders from selling shares for a set period after an IPO, typically about 180 days."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Founder vesting with a cliff",
+  "back": "Shares vest over time, but none vest until a first period (often one year) has passed, after which a tranche vests at once."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Staged financing",
+  "back": "Releasing capital in rounds tied to milestones, which gives the investor an option to stop funding."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Venture debt",
+  "back": "Loans to venture-backed companies, usually with warrants, used to extend the runway between equity rounds."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Growth equity",
+  "back": "Minority investment in profitable or fast-growing companies with proven models, using little or no leverage."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Primary versus secondary shares",
+  "back": "Primary shares are newly issued and raise cash for the company. Secondary shares are sold by existing holders and bring no cash to the company."
+ },
+ {
+  "domain": "venture_growth",
+  "front": "Venture capital J-curve",
+  "back": "Early returns are negative because of fees and write-downs, then rise as successful investments mature and are revalued."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Expected loss formula",
+  "back": "Expected loss = probability of default x loss given default x exposure at default. LGD equals 1 minus the recovery rate."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Credit triangle",
+  "back": "Spread is approximately hazard rate x (1 - recovery). It links CDS spreads, default intensity and recovery in one line."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "What does exposure at default measure?",
+  "back": "The amount owed when default occurs. On credit lines it can exceed the drawn balance because borrowers tend to draw more before failing."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Merton model view of equity",
+  "back": "Equity is a call option on the firm's assets with a strike equal to the debt face value. Equity holders keep the upside above debt."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Merton model view of risky debt",
+  "back": "Risky debt equals a risk-free bond minus a put option on the firm's assets. Debt holders effectively write that put to equity holders."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Structural versus reduced-form credit models",
+  "back": "Structural models tie default to asset value versus liabilities. Reduced-form models treat default as a surprise driven by a hazard rate fitted to market prices."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Distance to default",
+  "back": "The number of standard deviations separating asset value from the default barrier. A larger distance means lower default likelihood."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Risk-neutral versus real-world default probability",
+  "back": "Market-implied (risk-neutral) probabilities are usually higher than historical ones, since spreads include a risk premium and liquidity compensation."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Hazard rate",
+  "back": "The instantaneous conditional chance of default per unit of time, given survival so far. A constant hazard of h gives survival of exp(-h x t)."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Conditional versus unconditional default probability",
+  "back": "Unconditional is the chance of default in a given year from today. Conditional divides by the survival probability to that year."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "CDS in one sentence",
+  "back": "A contract in which the protection buyer pays a periodic spread and receives a payment of notional x (1 - recovery) if a credit event occurs."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "CDS-bond basis",
+  "back": "The CDS spread minus the bond's z-spread. A negative basis often appears when cash bonds cheapen under funding stress."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "CDS upfront payment approximation",
+  "back": "Upfront is roughly (market spread - standard coupon) x risky annuity. It is paid by the buyer when the market spread exceeds the coupon."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "CDS index versus single-name CDS",
+  "back": "An index covers a standardized equally weighted basket with a fixed coupon. A default settles only the defaulted name's share of notional."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "CDO tranche attachment and detachment points",
+  "back": "Attachment is the loss level where a tranche starts to lose, and detachment is where it is fully wiped out. Thickness is the gap between them."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Subordination as credit enhancement",
+  "back": "The share of the capital structure ranking below a class. Losses must exhaust that cushion before the class is hit."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Effect of higher default correlation on tranches",
+  "back": "Equity tranche value rises and senior tranche value falls, since defaults cluster. Expected pool loss is unchanged."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Cash CLO versus synthetic CDO",
+  "back": "A cash CLO owns loans and pays notes from their collections. A synthetic CDO takes exposure through credit default swaps."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Overcollateralization test",
+  "back": "Compares collateral par with the notes at and above a class. A failed test diverts cash to repay senior notes until cured."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Interest coverage test in a CLO",
+  "back": "Compares interest collected with interest due on the notes at and above a class. A breach redirects cash from junior holders to senior paydown."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Excess spread",
+  "back": "Collateral interest left after coupons, fees and servicing. It is the first buffer against credit losses in a securitization."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Equity tranche of a CLO",
+  "back": "The residual, first-loss claim, paid after all debt. It carries the highest risk and potential return."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Maintenance versus incurrence covenant",
+  "back": "Maintenance covenants are tested at regular dates, while incurrence covenants apply only when the borrower takes a specified action."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "What is a maintenance covenant?",
+  "back": "A financial test, such as maximum leverage, that the borrower must meet at regular dates or face a technical default."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Typical recovery ranking",
+  "back": "Senior secured loans recover most, then senior unsecured bonds, then subordinated bonds, and equity usually recovers least."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "What is a cramdown in bankruptcy?",
+  "back": "Court confirmation of a plan over the objection of a dissenting class, provided the plan is fair and equitable to that class."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Structural subordination",
+  "back": "Parent-level creditors reach subsidiary assets only after the subsidiary's own creditors are paid."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Negative pledge clause",
+  "back": "A covenant that stops the borrower from granting security to other lenders that would rank ahead of existing creditors."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Cross-default clause",
+  "back": "A default on one obligation lets lenders under other agreements declare default and accelerate, avoiding unequal treatment."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Fallen angel",
+  "back": "A bond that was investment grade when issued and has been downgraded to speculative grade, often prompting forced selling."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Investment grade boundary",
+  "back": "BBB- (S&P and Fitch) or Baa3 (Moody's) is the lowest investment grade. BB+ or Ba1 is the first speculative grade."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Spread duration",
+  "back": "The approximate percent price change for a one percentage point move in credit spread. Price change is about -spread duration x change in spread."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Unexpected loss on a single loan",
+  "back": "With fixed LGD, standard deviation of loss is EAD x LGD x the square root of PD x (1 - PD). Economic capital is a high loss quantile minus expected loss."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Credit valuation adjustment (CVA)",
+  "back": "The market value of counterparty default risk on a derivative, roughly PD x LGD x expected exposure."
+ },
+ {
+  "domain": "credit_risk_structuring",
+  "front": "Wrong-way risk",
+  "back": "Exposure to a counterparty grows as its credit quality deteriorates, so independent assumptions understate expected loss."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Catastrophe bond",
+  "back": "A bond whose principal is reduced or lost if a defined catastrophe event meets the trigger, and which pays a coupon for bearing that risk."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Cat bond return components",
+  "back": "Collateral yield plus a risk spread paid through the reinsurance premium."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Special purpose vehicle in a cat bond",
+  "back": "The issuer that holds investor collateral in a trust and enters the reinsurance contract with the sponsor."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Indemnity trigger",
+  "back": "Payout based on the sponsor's actual losses. It has the lowest basis risk and the highest moral hazard."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Parametric trigger",
+  "back": "Payout based on a physical measure such as wind speed or earthquake magnitude. It settles quickly but carries the highest basis risk."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Industry loss trigger",
+  "back": "Payout based on an index of industry-wide insured losses from the event."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Modeled loss trigger",
+  "back": "Payout based on a catastrophe model applied to the sponsor's exposure data and event parameters."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Attachment and exhaustion points",
+  "back": "The loss level at which a layer starts to lose principal and the level at which it is fully lost."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Expected loss of a cat bond",
+  "back": "Probability of loss times average severity. The spread is compared with it as a multiple."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Return period",
+  "back": "The average interval between events of a given size. A 1-in-100-year event has an annual probability of 1%."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Collateralized reinsurance",
+  "back": "A private reinsurance contract fully funded by the investor, which is less liquid than a cat bond."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Trapped collateral",
+  "back": "Funds held back after an event until claims are settled, which delays their return to investors."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Industry loss warranty (ILW)",
+  "back": "Protection that pays when both the buyer's loss and an industry loss threshold are reached."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Hard and soft reinsurance markets",
+  "back": "Hard markets follow large losses, with higher prices and tighter terms. Soft markets follow quiet years, with lower prices."
+ },
+ {
+  "domain": "insurance_linked",
+  "front": "Peak perils",
+  "back": "The perils with the largest insured losses: US hurricane, US earthquake and European windstorm."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Unitranche loan",
+  "back": "A single facility combining senior and junior debt at one blended rate. Lenders split risk through an agreement among lenders."
+ },
+ {
+  "domain": "private_credit",
+  "front": "First-out versus last-out lender",
+  "back": "First-out lenders are repaid first after enforcement and earn a lower spread. Last-out lenders earn more for bearing first losses."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Blended unitranche spread",
+  "back": "The size-weighted average of the first-out and last-out spreads. For example, equal tranches at 400 and 900 blend to 650 basis points."
+ },
+ {
+  "domain": "private_credit",
+  "front": "PIK interest",
+  "back": "Payment-in-kind interest is added to principal rather than paid in cash, so the balance compounds. It preserves cash but raises leverage."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Mezzanine debt",
+  "back": "Subordinated debt between senior loans and equity. It pays higher coupons, often with PIK features and warrants."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Direct lending",
+  "back": "Non-bank lenders negotiate loans directly with middle-market borrowers, usually floating rate and held to maturity, earning an illiquidity premium."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Illiquidity premium",
+  "back": "Extra yield earned for holding assets that cannot be sold quickly, often estimated as private loan yield minus a comparable liquid loan yield after loss."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Floating-rate loan with a floor",
+  "back": "The coupon is the greater of the reference rate and the floor, plus the spread. A floor protects income when rates are very low."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Original issue discount (OID)",
+  "back": "A loan funded below par. The discount adds to yield, roughly spread over the loan's expected life."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Business development company (BDC)",
+  "back": "A closed-end vehicle that invests in private companies. It typically elects RIC status and distributes at least 90% of taxable income."
+ },
+ {
+  "domain": "private_credit",
+  "front": "BDC leverage limit",
+  "back": "Asset coverage of at least 150% is allowed after the 2018 change, which means debt-to-equity up to 2 to 1."
+ },
+ {
+  "domain": "private_credit",
+  "front": "BDC qualifying assets",
+  "back": "At least 70% of total assets must be qualifying assets such as private U.S. operating companies."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Loan-to-own strategy",
+  "back": "Buying debt at a discount with the aim of taking control of the reorganized company by converting it into equity."
+ },
+ {
+  "domain": "private_credit",
+  "front": "What is a plan of reorganization?",
+  "back": "A court-approved plan that sets out how each class of claims is treated and how the firm emerges from bankruptcy."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Debtor-in-possession (DIP) financing",
+  "back": "Super-priority loans made during Chapter 11 to fund operations. They rank ahead of most existing claims."
+ },
+ {
+  "domain": "private_credit",
+  "front": "What is a warrant coverage in venture debt?",
+  "back": "The amount of warrants granted to the lender, stated as a percentage of the loan, as extra return for taking venture risk."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Warrant coverage",
+  "back": "The warrant value expressed as a percentage of the loan. At 8% on 10 million, warrants cover 800,000 of exercise value."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Equity cure",
+  "back": "A sponsor injects equity that counts toward EBITDA or reduces debt in covenant tests, curing a breach. It is usually capped."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Non-accrual loan",
+  "back": "A loan on which interest income is no longer recognized because collection is doubtful, until cash is received or accrual resumes."
+ },
+ {
+  "domain": "private_credit",
+  "front": "Asset-based lending versus cash-flow lending",
+  "back": "Asset-based lending sizes the loan on collateral such as receivables and inventory. Cash-flow lending relies on earnings and leverage multiples."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Client interests first",
+  "back": "Professionals place the interests of clients above their own and their employer's, within the law."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Priority of transactions",
+  "back": "Client transactions come first, then employer transactions, then personal transactions."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Material nonpublic information (MNPI)",
+  "back": "Information that a reasonable investor would find important and that has not been made public. Trading or tipping on it is prohibited."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Mosaic theory",
+  "back": "An analyst may combine public information with non-material nonpublic fragments to reach a conclusion, even if that conclusion is material."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Front-running",
+  "back": "Trading for a personal or firm account ahead of a pending client order to profit from its price effect."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Fair dealing",
+  "back": "Treating all clients equitably in recommendations, allocations, and communications, without favoring any account."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Cherry-picking",
+  "back": "Allocating profitable trades to a favored account and losing trades to others after the results are known."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Conflict of interest handling",
+  "back": "Avoid the conflict where possible and disclose it clearly, in time, to clients and the employer."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Referral fees",
+  "back": "Compensation for referring business must be disclosed to the employer and to prospective clients before the referral."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Independence and objectivity",
+  "back": "Do not let gifts, hospitality, or relationships compromise or appear to compromise professional judgment."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Reasonable basis for a recommendation",
+  "back": "A recommendation needs diligent investigation and analysis, not only marketing material from the product provider."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Duty of confidentiality",
+  "back": "Client information is kept confidential unless disclosure is required by law, relates to illegal activity, or the client permits it."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Stricter standard rule",
+  "back": "When law and the ethical code differ, follow whichever is stricter."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Supervisor responsibility",
+  "back": "Supervisors set up reasonable procedures to prevent violations and act promptly when they learn of one."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Reporting misconduct",
+  "back": "Use the firm's reporting channels, such as compliance, when a colleague's conduct may breach the law or the code."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Use of a designation by candidates",
+  "back": "Candidates may state candidacy but may not claim to hold a designation they have not yet earned."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Exam confidentiality",
+  "back": "Sharing exam content undermines the credential and is a breach of professional conduct."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Suitability",
+  "back": "Recommendations should match the client's objectives, constraints, risk tolerance, and liquidity needs."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Facts versus opinions",
+  "back": "Communications should separate facts from opinions and forecasts, and describe the uncertainty involved."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Record retention",
+  "back": "Keep records that support recommendations and actions so the basis can be shown to clients and regulators."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Plagiarism",
+  "back": "Presenting another person's work as one's own, including research, charts, or analysis, without attribution."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Market manipulation",
+  "back": "Actions that distort prices or volume to mislead market participants, such as marking the close."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Performance presentation standard",
+  "back": "Performance must be fair, accurate, and complete, and backtested or hypothetical results must be clearly labeled."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Survivorship bias in track records",
+  "back": "Leaving out closed or failed funds overstates average performance and misleads investors."
+ },
+ {
+  "domain": "ethics_principles",
+  "front": "Disclosing material strategy changes",
+  "back": "Clients should be told promptly when a fund's strategy, leverage, or risk changes materially."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What two duties are central to fiduciary status?",
+  "back": "The duty of loyalty, which puts the client's interests first, and the duty of prudence, which means acting with the care of a skilled professional."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How is a fiduciary's decision judged?",
+  "back": "By the soundness and documentation of the process at the time it was made, not by hindsight about the result."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is suitability?",
+  "back": "Matching recommendations to the client's objectives, risk tolerance, liquidity needs, time horizon and circumstances."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "When should a client's profile be updated?",
+  "back": "Periodically and when circumstances change materially, such as a new job, a liquidity need or a change in wealth."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What must be done about conflicts of interest?",
+  "back": "Identify them, avoid them where possible and disclose those that remain so clients can judge the advice."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is misrepresentation in client communication?",
+  "back": "Any false or misleading statement or omission about services, qualifications, returns or risks, including unlabeled hypothetical results."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How should hypothetical performance be presented?",
+  "back": "Clearly labeled as hypothetical, with assumptions and limitations explained, and not mixed with actual results without labels."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "Time-weighted versus money-weighted return",
+  "back": "Time-weighted return removes the effect of cash flow timing to judge the manager, while money-weighted return reflects the investor's own experience."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How do you annualize a multi-year cumulative return?",
+  "back": "Take the cumulative growth factor to the power of one over the number of years, then subtract one."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "Why use geometric rather than arithmetic average returns for presentation?",
+  "back": "The geometric average reflects compounding and shows what the investor actually earned, while the arithmetic average can overstate it."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is cherry-picking in performance presentation?",
+  "back": "Showing only the best accounts or periods. A fair composite includes all accounts that follow the same strategy."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "Gross versus net performance disclosure",
+  "back": "Show returns net of fees, or show both gross and net with fee details, since investors receive the net result."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is the duty of confidentiality?",
+  "back": "Client information may be released only with consent or when the law requires it, and then only to the extent required."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "Why must records be kept?",
+  "back": "Records support recommendations and decisions, and allow review by clients, supervisors and regulators for as long as law and firm policy require."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is supervisory responsibility?",
+  "back": "Setting up and enforcing reasonable procedures to prevent and detect violations by people under one's supervision."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "Can a fiduciary delegate away its duty?",
+  "back": "No. It remains responsible for prudently selecting and monitoring any sub-adviser."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is a soft dollar arrangement?",
+  "back": "Using client commissions to pay for research or services. It is acceptable only when clients benefit and the arrangement is disclosed."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is best execution?",
+  "back": "Seeking the most favorable overall terms for a client, considering price, costs, speed and likelihood of execution, not only the commission."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is fair trade allocation?",
+  "back": "Distributing fills among clients under a documented, pre-set policy such as pro rata, without favoring high-fee or favored accounts."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How should gifts from sponsors be handled?",
+  "back": "Decline or disclose them under firm policy so they cannot influence recommendations."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What if law and the professional code differ?",
+  "back": "Follow the stricter of the two."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How should third-party research be used?",
+  "back": "With proper attribution and permission, never presenting another party's work as one's own."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What is a side letter fairness concern?",
+  "back": "Preferential terms for one investor, such as better liquidity, may harm others and should be disclosed or avoided."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "How should hard-to-value assets be priced?",
+  "back": "Using an independent valuation process or third-party review, not only the manager's internal model."
+ },
+ {
+  "domain": "professionalism_fiduciary",
+  "front": "What should happen after finding a material pricing error?",
+  "back": "Correct it, inform affected investors and adjust any fees or transactions that relied on the wrong value."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Bitcoin supply cap",
+  "back": "21 million coins, released through block rewards that halve about every four years."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Bitcoin halving",
+  "back": "The block subsidy is cut in half every 210,000 blocks, roughly every four years. It reached 3.125 bitcoin per block in April 2024."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Ethereum Merge",
+  "back": "The September 2022 move from proof of work to proof of stake."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Proof of stake validator",
+  "back": "A participant who locks tokens as collateral to validate blocks and earns rewards, with a risk of slashing for misbehavior."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Fiat-backed stablecoin",
+  "back": "A token intended to hold a stable value, supported by reserve assets held by an issuer. Risks include reserve quality and issuer failure."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Algorithmic stablecoin risk",
+  "back": "Stability relies on a market mechanism or companion token instead of full reserves, so it can collapse when confidence falls."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Cold storage",
+  "back": "Holding private keys offline, which reduces exposure to online hacking but slows access."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Multi-signature wallet",
+  "back": "A wallet that needs several independent keys to approve a transaction, reducing single-person risk."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Equation of exchange for crypto",
+  "back": "MV = PQ links the value of a monetary network to transaction volume and velocity."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Metcalfe's law",
+  "back": "A network's value grows with the square of its users, because of the number of possible connections."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Annualizing daily crypto volatility",
+  "back": "Multiply daily volatility by the square root of 365, since digital assets trade every day."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Fat tails in crypto returns",
+  "back": "Extreme gains and losses occur more often than a normal distribution implies, so use drawdown and CVaR as well as standard deviation."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Sharpe rule for adding an asset",
+  "back": "Adding a small position raises the portfolio Sharpe ratio if the asset's Sharpe ratio exceeds the portfolio's Sharpe ratio times their correlation."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Risk budgeting for crypto",
+  "back": "Size the position by its contribution to portfolio risk, since a small weight can account for a large share of volatility."
+ },
+ {
+  "domain": "crypto_allocation",
+  "front": "Contango in futures-based crypto funds",
+  "back": "Rolling into higher-priced contracts creates negative roll yield and a drag against the spot price."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is a blockchain?",
+  "back": "A shared ledger of transactions grouped in blocks, each linked to the previous block by a cryptographic hash."
+ },
+ {
+  "domain": "dlt",
+  "front": "What makes a blockchain tamper-evident?",
+  "back": "Each block holds the previous block's hash, so changing an old block breaks every later link."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is proof of work?",
+  "back": "Miners compete to find a hash below a target. The work is costly to produce and cheap to verify."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is proof of stake?",
+  "back": "Validators are chosen to propose and confirm blocks based on cryptocurrency they lock up as collateral."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is slashing?",
+  "back": "A penalty that destroys part of a validator's stake for violating protocol rules, such as signing conflicting blocks."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is a 51 percent attack?",
+  "back": "An attacker with majority hash power or stake rewrites recent history, for example to double spend."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is a smart contract?",
+  "back": "Code stored on a blockchain that runs automatically when set conditions are met."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is an oracle?",
+  "back": "A service that feeds off-chain data, such as prices, to smart contracts."
+ },
+ {
+  "domain": "dlt",
+  "front": "Hot wallet versus cold wallet",
+  "back": "A hot wallet stays connected to the internet and is convenient but more exposed. A cold wallet keeps keys offline."
+ },
+ {
+  "domain": "dlt",
+  "front": "What does a private key do?",
+  "back": "It signs transactions to prove ownership of funds at the matching address. Losing it means losing access."
+ },
+ {
+  "domain": "dlt",
+  "front": "Hard fork versus soft fork",
+  "back": "A hard fork changes the rules in a way old nodes reject and may split the chain. A soft fork tightens rules while remaining compatible."
+ },
+ {
+  "domain": "dlt",
+  "front": "Permissioned versus permissionless blockchain",
+  "back": "Permissioned networks admit approved participants only. Permissionless networks, like Bitcoin, let anyone join."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is a layer 2 network?",
+  "back": "A system that processes transactions off the main chain and posts results back, raising throughput while using the base chain for security."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is an automated market maker?",
+  "back": "A smart contract that trades from a pool of tokens using a pricing formula, such as constant product x times y equals k."
+ },
+ {
+  "domain": "dlt",
+  "front": "What is Bitcoin's supply limit and halving schedule?",
+  "back": "21 million coins, with the block reward halving every 210,000 blocks, about every four years."
+ }
+]
